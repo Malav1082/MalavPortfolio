@@ -1,0 +1,29 @@
+﻿
+> portfolio@0.1.0 lint
+> eslint
+
+
+E:\Portfolio\src\components\3d\CoreSphere.tsx
+  167:13  warning  'noiseIntensity' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+E:\Portfolio\src\components\3d\ParticleSystem.tsx
+   1:1   warning  Unused eslint-disable directive (no problems were reported from 'react-hooks/exhaustive-deps')
+  18:13  warning  Unused eslint-disable directive (no problems were reported from 'react-hooks/exhaustive-deps')
+
+E:\Portfolio\src\components\3d\SceneCoordinator.tsx
+  32:9  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Portfolio\src\components\3d\SceneCoordinator.tsx:32:9
+  30 |
+  31 |         // Smooth camera movement
+> 32 |         camera.position.z = THREE.MathUtils.lerp(camera.position.z, targetZ, delta * 2);
+     |         ^^^^^^^^^^^^^^^ `camera` cannot be modified
+  33 |     });
+  34 |
+  35 |     return null;  react-hooks/immutability
+
+Γ£û 4 problems (1 error, 3 warnings)
+  0 errors and 2 warnings potentially fixable with the `--fix` option.
+
